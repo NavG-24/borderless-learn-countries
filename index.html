@@ -3,13 +3,20 @@
 a.bm{display:inline-block;padding:12px 18px;background:#1f3b5a;color:#fff;border-radius:8px;text-decoration:none;font-weight:600;cursor:grab}
 ol li{margin:8px 0} kbd{background:#fff;border:1px solid #bbb;border-radius:4px;padding:1px 5px}</style></head><body>
 <h1>Borderless Learn Countries</h1>
-<p>Drag this button onto your Favorites bar:</p>
+<p>Plays <a href="https://farflung.game/learn-countries">Farflung's Learn Countries</a> with country borders hidden. Works in desktop browsers. Pick one way to install it:</p>
+<h2>Option 1: Bookmark button (quickest)</h2>
+<p>Drag this button onto your bookmarks or favorites bar:</p>
 <p><a class="bm" href="javascript:!function(){&quot;use strict&quot;;const e=&quot;borderlessLearn:on&quot;;let t=&quot;0&quot;!==localStorage.getItem(e);const n=new WeakSet;let o=null;const r=()=&gt;location.pathname.startsWith(&quot;/learn-countries&quot;);function s(){r()&amp;&amp;(o&amp;&amp;document.querySelector(&quot;.pm-canvas&quot;)||(o=null),o||(o=function(){const e=document.querySelector(&quot;.stage&quot;)||document.getElementById(&quot;root&quot;)||document.body,t=e&amp;&amp;Object.keys(e).find(e=&gt;e.startsWith(&quot;__reactFiber&quot;));if(!t)return null;let n=e[t];for(;n.return;)n=n.return;const o=[n],r=new Set;let s=0;for(;o.length&amp;&amp;s++&lt;2e5;){const e=o.pop();if(!e||r.has(e))continue;r.add(e);let t=e.memoizedState,n=0;for(;t&amp;&amp;n++&lt;60;){const e=t.memoizedState;for(const t of[e,e&amp;&amp;e.current,Array.isArray(e)?e[0]:null])if(t&amp;&amp;&quot;object&quot;==typeof t&amp;&amp;&quot;bordersShown&quot;in t&amp;&amp;&quot;hoverEnabled&quot;in t&amp;&amp;&quot;function&quot;==typeof t.requestRender)return t;t=t.next}e.child&amp;&amp;o.push(e.child),e.sibling&amp;&amp;o.push(e.sibling)}return null}(),o&amp;&amp;(!function(e){if(!n.has(e)){for(const n of[&quot;bordersShown&quot;,&quot;hoverEnabled&quot;]){let o=e[n];Object.defineProperty(e,n,{configurable:!0,get:()=&gt;(!t||!r())&amp;&amp;o,set:e=&gt;{o=e}})}n.add(e)}}(o),o.requestRender())),c())}let i;function c(){i||(i=document.createElement(&quot;button&quot;),i.style.cssText=&quot;position:fixed;right:12px;bottom:12px;z-index:2147483647;padding:6px 10px;font:600 12px/1 system-ui,sans-serif;border-radius:6px;border:1px solid %23333;background:%23fff;color:%23222;cursor:pointer;opacity:.85&quot;,i.title=&quot;Toggle country borders (B)&quot;,i.addEventListener(&quot;click&quot;,l),document.body.appendChild(i)),i.style.display=r()?&quot;&quot;:&quot;none&quot;,i.textContent=t?&quot;Borders: off&quot;:&quot;Borders: on&quot;}function l(){t=!t,localStorage.setItem(e,t?&quot;1&quot;:&quot;0&quot;),c(),o&amp;&amp;o.requestRender()}document.addEventListener(&quot;keydown&quot;,e=&gt;{&quot;b&quot;!==e.key&amp;&amp;&quot;B&quot;!==e.key||e.ctrlKey||e.metaKey||e.altKey||/input|textarea|select/i.test(e.target.tagName)||!r()||l()}),setInterval(s,1e3),s()}();">Borderless Learn</a></p>
 <ol>
-<li>No Favorites bar showing? Press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> in Edge first.</li>
+<li>No Favorites bar showing? Press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> (<kbd>Cmd</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> on Mac) first.</li>
 <li>Drag the blue button up onto the bar.</li>
 <li>Open <a href="https://farflung.game/learn-countries">farflung.game/learn-countries</a> and click <b>Borderless Learn</b> on the bar.</li>
 <li>Pick any region. Borders stay hidden. Press <kbd>B</kbd> or use the button in the bottom-right corner to toggle them.</li>
 </ol>
-<p>Click the favorite again after a full page reload.</p>
+<p>Click the bookmark again after a full page reload.</p>
+<h2>Option 2: Automatic (runs every time)</h2>
+<ol><li>Install the free <a href="https://www.tampermonkey.net/">Tampermonkey</a> browser extension.</li>
+<li>Open <a href="https://raw.githubusercontent.com/NavG-24/borderless-learn-countries/main/farflung-borderless-learn.user.js">this install link</a> and click <b>Install</b>.</li>
+<li>Go to learn-countries and play. Updates install automatically.</li></ol>
+<p><a href="https://github.com/NavG-24/borderless-learn-countries">Source code</a></p>
 </body></html>
